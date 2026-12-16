@@ -1,0 +1,33 @@
+# Productivity 2: Email Draft
+
+**Task:** Write a professional email to my trainer asking for the portfolio re-check.
+
+**Prompt used:**
+
+```text
+Write a short, polite email to my trainer saying I have updated my GitHub AI
+portfolio after the review and ask for a re-check.
+```
+
+**Email:**
+
+Subject: GitHub AI Portfolio Updated - Request for Re-check
+
+Dear Sir/Madam,
+
+I have reviewed the feedback on my GitHub AI portfolio and updated the same repository:
+https://github.com/hari44110388/my_ai_protfolio_44110388
+
+The following items are now added:
+1. README with my name, course and skills
+2. Five prompt templates with before/after versions and scores
+3. AI coding sample with the bug found and fixed
+4. Productivity samples (summary, email and slide outline)
+5. Reflection
+
+My individual AI mini-project (Fitness Log Progress Coach) is already in the `mini_project` folder with its live link.
+
+Kindly re-check the portfolio at your convenience.
+
+Thank you,
+Kobaku Srihari
