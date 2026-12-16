@@ -60,10 +60,11 @@ For Streamlit Community Cloud deployment, configure `GROQ_API_KEY` in **App Sett
 
 ## 6. Testing & Responsible AI
 
-- **Automated Tests:** `20 / 20` tests passing (`.\.venv\Scripts\python.exe -m pytest -v`) covering registration/login, per-user isolation, workout CRUD, CSV validation & duplicate prevention, Workout Library, analytics, Groq error handling, 10% guardrail enforcement, and full Streamlit `AppTest` navigation. See [test-log.md](file:///c:/Users/placement/Desktop/fitnessCoach/test-log.md).
+- **Automated Tests:** `20 / 20` tests passing (`.\.venv\Scripts\python.exe -m pytest -v`) covering registration/login, per-user isolation, workout CRUD, CSV validation & duplicate prevention, Workout Library, analytics, Groq error handling, 10% guardrail enforcement, and full Streamlit `AppTest` navigation. See [test-log.md](./test-log.md).
 - **Responsible AI:** No medical diagnoses, injury treatments, or supplement advice. Pain-related inputs trigger: *"If you are experiencing pain, consult a qualified healthcare professional."*
 
 ## 7. Project Links
 
-- **GitHub Repository:** _Not yet published (add repository URL after pushing)._
-- **Live Streamlit Deployment:** _Not yet deployed (add Streamlit Community Cloud URL after deployment)._
+- **GitHub Repository:** https://github.com/hari44110388/my_ai_protfolio_44110388
+- **Live Streamlit Deployment:** https://myaiprotfolio44110388-nr5umjavvuvt9xvgtofebg.streamlit.app/
+
