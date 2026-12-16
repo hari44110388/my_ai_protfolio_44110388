@@ -1,0 +1,49 @@
+# Prompt Template 1: JSON Formatting
+
+**Goal:** Get workout data from text in a format Python can read without mistakes (CSV can be misread; JSON with a fixed schema cannot).
+
+## Before
+
+```text
+Extract the workout details from the text below and give me the data.
+```
+
+## After
+
+```text
+Extract Fitness Log Progress Coach data from the text below.
+Return ONLY raw valid JSON matching this exact schema.
+Do not add intro text, explanation or markdown backticks.
+Use null for any missing value.
+
+Schema:
+{
+  "workouts": [
+    {
+      "date": "YYYY-MM-DD",
+      "exercise": "string",
+      "sets": integer,
+      "reps": integer,
+      "weight_kg": number,
+      "duration_min": number or null,
+      "effort": integer 1-10
+    }
+  ]
+}
+
+Text:
+<<paste workout text here>>
+```
+
+## Score (rubric, 5 checks)
+
+| Check | Before | After |
+|-------|--------|-------|
+| Output is valid JSON | No (extra sentences around it) | Yes |
+| Keys match the schema exactly | No | Yes |
+| No markdown fences or intro text | No | Yes |
+| Missing values are `null`, not invented | No | Yes |
+| Types are correct (integers, numbers) | Yes | Yes |
+| **Total** | **2/5** | **5/5** |
+
+Why it matters: in my app, malformed AI JSON is rejected cleanly by Python (test TC-10 passes).
